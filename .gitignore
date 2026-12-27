@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+.env
+
+# ML artifacts (pretrained ONNX model auto-downloads from Hugging Face on startup)
+backend/ml_models/
+ml_models/
+
+# Node / Frontend
+node_modules/
+dist/
+*.local
+*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
